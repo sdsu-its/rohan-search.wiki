@@ -1,5 +1,3 @@
-**Search**
-----
   Search for files whose name matches those in the DB
 
 * **URL**
