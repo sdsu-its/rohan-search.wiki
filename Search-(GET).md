@@ -25,7 +25,20 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `[{ id : 12, name : "Michael Bloom" }]`
+    **Content:** `<table style="width:100%">
+            <tr>
+                <td class="column_header">File Name</td>
+                <td class="column_header">File Size</td>
+                <td class="column_header">Streaming Ticket</td>
+            </tr>
+            <tr>
+                <td>MOSTLY_MARTHA.mp4</td>
+                <td>563.16 MB</td>
+                <td>
+                    <button onclick="getEmail('MOSTLY_MARTHA.mp4', '/nas/streaming/faculty/ondemand/user/rebien_kristin/MOSTLY_MARTHA.mp4')">Email Streaming Ticket</button>
+                </td>
+            </tr>
+        </table>`
 
  
 * **Error Response:**
