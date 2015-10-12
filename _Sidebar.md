@@ -1,4 +1,4 @@
-* [Home](/)
+* [Home](https://github.com/sdsu-its/rohan-search/wiki/)
 
 ### API Endpoints
 * [Search (GET)](Search-(GET))
