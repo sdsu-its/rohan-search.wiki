@@ -1,7 +1,7 @@
-* [Home](sdsu-its/rohan-search/)
+* [Home](/)
 
 ### API Endpoints
-* [Search (GET)](sdsu-its/rohan-search/Search-(GET))
-* [Search (POST)](sdsu-its/rohan-search/Search-(POST))
-* [Email (GET)](sdsu-its/rohan-search/Email-(GET))
-* [Ticket (GET)](sdsu-its/rohan-search/Ticket-(GET))
+* [Search (GET)](Search-(GET))
+* [Search (POST)](Search-(POST))
+* [Email (GET)](Email-(GET))
+* [Ticket (GET)](Ticket-(GET))
