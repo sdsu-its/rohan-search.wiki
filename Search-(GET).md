@@ -25,7 +25,10 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `<table style="width:100%">
+    **Content:**
+
+    ```
+<table style="width:100%">
             <tr>
                 <td class="column_header">File Name</td>
                 <td class="column_header">File Size</td>
@@ -38,7 +41,8 @@
                     <button onclick="getEmail('MOSTLY_MARTHA.mp4', '/nas/streaming/faculty/ondemand/user/rebien_kristin/MOSTLY_MARTHA.mp4')">Email Streaming Ticket</button>
                 </td>
             </tr>
-        </table>`
+        </table>
+```
 
  
 * **Error Response:**
