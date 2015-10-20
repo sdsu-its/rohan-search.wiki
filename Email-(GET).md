@@ -12,6 +12,8 @@ Send an Email to the supplied email with the Streaming Ticket attached as well a
  
   **Required:**
 
+   `attach=[string]`   
+
    `email=[string]` 
 
    `path=[string]` 
@@ -19,6 +21,8 @@ Send an Email to the supplied email with the Streaming Ticket attached as well a
    `name=[string]`
 
 * **Data Params**
+
+  `attach` denotes whether or not to attach the original file (if it does not use a streaming ticket) 
 
   `email` is the Email address to which the email will be sent
 
